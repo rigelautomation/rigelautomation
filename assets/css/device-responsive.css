@@ -1,0 +1,31 @@
+/* Responsive refinements, loaded after the original theme. */
+img, video, canvas, iframe { max-width:100%; }
+img, video { height:auto; }
+.row > *, .main-menu__left, .main-menu__main-menu-box { min-width:0; }
+.mobile-nav__content { max-width: 90vw; overscroll-behavior:contain; }
+.chat-popup { max-width:100vw; max-height:90vh; overflow-y:auto; }
+.counter-one-2 h1 { font-size:clamp(26px,5vw,60px)!important; overflow-wrap:anywhere; line-height:1.2; }
+.counter-one-2 ul ul { flex-wrap:wrap; gap:8px 16px; padding-left:12px; }
+.counter-one-2 ul ul li { margin-left:0!important; overflow-wrap:anywhere; }
+.footer-widget a, .mobile-nav__contact a, .about-one__text, .contact-one a { overflow-wrap:anywhere; }
+@media(max-width:1199px){
+ .main-menu__wrapper-inner { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+ .main-menu__logo img { max-width: min(220px,60vw); }
+ .main-menu__main-menu-box { flex-shrink:0; }
+ .main-menu .mobile-nav__toggler { display:inline-flex; align-items:center; justify-content:center; min-width:44px; min-height:44px; }
+}
+@media(max-width:767px){
+ .container { padding-left:16px; padding-right:16px; }
+ .main-menu__wrapper-inner { padding:8px 16px!important; }
+ .main-slider__title { font-size:clamp(27px,7vw,44px)!important; line-height:1.15!important; overflow-wrap:anywhere; }
+ .section-title__title { font-size:clamp(24px,5.8vw,32px)!important; line-height:1.25!important; overflow-wrap:anywhere; }
+ .about-one__text, .about-one__right li { line-height:1.75!important; }
+ .about-one__right ul { padding-left:0; }
+ .chat-popup .popup-inner { padding:30px 20px; }
+ input, select, textarea { max-width:100%; font-size:16px!important; }
+ iframe { width:100%; }
+ .counter-one-2 h1 { margin-top:12px!important; }
+ .thm-btn { max-width:100%; white-space:normal; }
+}
+@media(max-width:359px){ .main-menu__logo img { max-width: 180px; } .mobile-nav__content { padding-left:12px; padding-right:12px; } }
+@media(prefers-reduced-motion:reduce){ .wow { animation-duration:0.01ms!important; } }
